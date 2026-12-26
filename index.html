@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhamed Ghoneim | AI UGC Creator — فيديوهات إعلانية للمنتجات</title>
+<meta name="description" content="فيديوهات AI UGC إعلانية قصيرة للمنتجات: مقدم واقعي يتحدث للكاميرا، تجربة للمنتج، خطاف قوي في أول 3 ثوانٍ وكلام مكتوب واضح.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0b0a08;--card:#171410;--line:#2b241a;--gold:#e8b34b;--gold2:#f5d07a;--text:#f5efe4;--muted:#b8ab94}
+body{background:radial-gradient(1000px 500px at 80% -10%,#2a1f0d 0,transparent 60%),var(--bg);color:var(--text);font-family:'Cairo',sans-serif;line-height:1.7}
+.en{font-family:'Inter',sans-serif;direction:ltr;unicode-bidi:embed}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}
+header{position:sticky;top:0;z-index:50;background:rgba(11,10,8,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:12px}
+.logo{display:flex;align-items:center;gap:12px}
+.mg{width:44px;height:44px;border-radius:12px;background:linear-gradient(135deg,var(--gold),#b97f1e);color:#171106;font-weight:900;display:grid;place-items:center;font-family:'Inter'}
+.logo b{font-size:1.05rem}.logo small{display:block;color:var(--muted);font-size:.78rem}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1c1305;font-weight:800;padding:11px 24px;border-radius:999px;border:0;cursor:pointer;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(232,179,75,.3)}
+.btn.ghost{background:transparent;color:var(--gold2);border:1px solid var(--gold)}
+.hero{padding:70px 0 40px;text-align:center}
+.badge{display:inline-block;border:1px solid var(--gold);color:var(--gold2);border-radius:999px;padding:4px 16px;font-size:.85rem;font-weight:700;margin-bottom:20px}
+h1{font-size:clamp(2rem,6vw,3.6rem);font-weight:900;line-height:1.25}
+h1 .g{color:var(--gold)}
+.hero p{color:var(--muted);max-width:680px;margin:18px auto 28px;font-size:1.08rem}
+.creator{margin-top:26px;color:var(--muted)}
+.creator b{color:var(--text)}
+.stats{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:36px 0 8px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 30px;min-width:140px}
+.stat b{display:block;font-size:1.7rem;color:var(--gold);font-family:'Inter'}
+.stat span{color:var(--muted);font-size:.88rem}
+section{padding:56px 0}
+h2{font-size:clamp(1.5rem,4vw,2.2rem);font-weight:900;text-align:center}
+.sub{text-align:center;color:var(--muted);margin:8px auto 30px;max-width:620px}
+.filters{display:flex;gap:9px;flex-wrap:wrap;justify-content:center;margin-bottom:34px}
+.filters button{background:var(--card);color:var(--text);border:1px solid var(--line);padding:8px 18px;border-radius:999px;font-family:inherit;font-weight:700;cursor:pointer;transition:.2s}
+.filters button:hover{border-color:var(--gold)}
+.filters button.on{background:var(--gold);color:#1c1305;border-color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:var(--gold)}
+.phone{position:relative;aspect-ratio:9/16;background:#000}
+.phone video{width:100%;height:100%;object-fit:cover;display:block}
+.play{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(transparent 55%,rgba(0,0,0,.55));cursor:pointer;border:0;width:100%}
+.play span{width:62px;height:62px;border-radius:50%;background:rgba(232,179,75,.94);display:grid;place-items:center;font-size:1.35rem;color:#1c1305;padding-right:4px}
+.dur{position:absolute;bottom:12px;inset-inline-start:12px;background:rgba(0,0,0,.72);padding:2px 10px;border-radius:999px;font-size:.8rem;font-family:'Inter';direction:ltr}
+.meta{padding:16px 18px 20px}
+.tag{display:inline-block;background:#2a2010;color:var(--gold2);font-size:.76rem;font-weight:700;padding:2px 11px;border-radius:999px;margin-bottom:8px}
+.meta h3{font-size:1.05rem;font-weight:800}
+.meta p{color:var(--muted);font-size:.9rem}
+.hide{display:none}
+.packs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+.pack{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:32px 26px;text-align:center;position:relative}
+.pack.hot{border-color:var(--gold);box-shadow:0 18px 44px rgba(232,179,75,.14)}
+.pack .flag{position:absolute;top:-14px;inset-inline-start:50%;transform:translateX(50%);background:var(--gold);color:#1c1305;font-weight:800;font-size:.8rem;padding:3px 16px;border-radius:999px}
+.pack h3{font-size:1.15rem}
+.price{font-size:2.6rem;font-weight:900;color:var(--gold);font-family:'Inter';direction:ltr;margin:8px 0 2px}
+.old{color:var(--muted);text-decoration:line-through;font-family:'Inter';direction:ltr}
+.pack ul{list-style:none;margin:18px 0 24px;color:var(--muted);text-align:start}
+.pack li{padding:5px 0}.pack li::before{content:"✓ ";color:var(--gold);font-weight:900}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 22px}
+.step b.n{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--gold);color:#1c1305;font-family:'Inter';font-size:1.1rem;margin-bottom:14px}
+.step p{color:var(--muted);font-size:.93rem}
+.cta{text-align:center;background:linear-gradient(135deg,#241a09,#171410);border:1px solid var(--gold);border-radius:26px;padding:52px 26px}
+footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:var(--muted);font-size:.9rem}
+@media(max-width:560px){.grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}.hero{padding-top:46px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <div class="logo"><div class="mg">MG</div><div><b class="en">Muhamed Ghoneim</b><small>محمد غنيم · AI UGC Creator</small></div></div>
+  <a class="btn" href="https://kafiil.com/service/265800" target="_blank" rel="noopener">اطلب فيديو</a>
+</div></header>
+
+<div class="wrap hero">
+  <span class="badge">AI UGC · فيديوهات إعلانية للمنتجات</span>
+  <h1>فيديو إعلاني لمنتجك<br><span class="g">يوقف السكرول ويبيع</span></h1>
+  <p>مقدم واقعي يتحدث للكاميرا، تجربة واضحة للمنتج، خطاف قوي في أول 3 ثوانٍ، وكلام مكتوب واضح ودعوة واحدة للشراء في الآخر. جاهز لتيك توك وريلز وفيسبوك، من غير تصوير ومن غير ما تبعت المنتج نفسه.</p>
+  <a class="btn" href="#works">شاهد العينات</a>
+  <a class="btn ghost" href="#packages">الباقات والأسعار</a>
+  <div class="creator">صناعة <b class="en">Muhamed Ghoneim</b> · <b>محمد غنيم</b> — AI UGC Creator</div>
+  <div class="stats">
+    <div class="stat"><b>12</b><span>عينة فيديو</span></div>
+    <div class="stat"><b>9</b><span>مجالات منتجات</span></div>
+    <div class="stat"><b>9:16</b><span>جاهز لتيك توك وريلز</span></div>
+    <div class="stat"><b>3</b><span>أيام للتسليم</span></div>
+  </div>
+</div>
+
+<section id="works" class="wrap">
+  <h2>العينات</h2>
+  <p class="sub">اثنتا عشرة عينة في تسعة مجالات. دوس على أي فيديو عشان يشتغل بالصوت.</p>
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="packages" class="wrap">
+  <h2>الباقات والأسعار</h2>
+  <p class="sub">سعر إطلاق خاص لأول طلبات، وبعده يرجع السعر الأساسي. كل باقة تشمل سكربت وخطاف وكلام مكتوب وتعديل واحد.</p>
+  <div class="packs">
+    <div class="pack">
+      <h3>فيديو واحد</h3>
+      <div class="price">$35</div><div class="old">$45</div>
+      <ul><li>فيديو عمودي 9:16 حتى 30 ثانية</li><li>خطاف قوي في أول 3 ثوانٍ</li><li>تجربة للمنتج أمام الكاميرا</li><li>كلام مكتوب واضح</li><li>تعديل واحد</li><li>تسليم خلال 3 أيام</li></ul>
+      <a class="btn" href="https://kafiil.com/service/265800" target="_blank" rel="noopener">اطلب فيديو</a>
+    </div>
+    <div class="pack hot">
+      <span class="flag">الأكثر قيمة</span>
+      <h3>ثلاثة فيديوهات</h3>
+      <div class="price">$95</div><div class="old">$135</div>
+      <ul><li>3 فيديوهات بثلاثة خطافات مختلفة</li><li>نفس المنتج بزوايا بيع متنوعة</li><li>كلام مكتوب واضح في كل فيديو</li><li>جولة تعديل واحدة</li><li>تسليم خلال 3 أيام</li></ul>
+      <a class="btn" href="https://kafiil.com/service/265800" target="_blank" rel="noopener">اطلب باقة الثلاثة</a>
+    </div>
+    <div class="pack">
+      <h3>خمسة فيديوهات</h3>
+      <div class="price">$180</div><div class="old">$225</div>
+      <ul><li>5 فيديوهات بخمسة خطافات للاختبار</li><li>نسخ سكربت متنوعة لنفس المنتج</li><li>كلام مكتوب واضح في كل فيديو</li><li>جولة تعديل واحدة</li><li>تسليم خلال 3 أيام</li></ul>
+      <a class="btn" href="https://kafiil.com/service/265800" target="_blank" rel="noopener">اطلب باقة الخمسة</a>
+    </div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>طريقة الشغل</h2>
+  <p class="sub">أربع خطوات بسيطة من أول رسالة لحد التسليم.</p>
+  <div class="steps">
+    <div class="step"><b class="n">1</b><h3>ابعت منتجك</h3><p>صور واضحة للمنتج والليبل مقروء، واسم المنتج وأهم فايدة والعميل المستهدف.</p></div>
+    <div class="step"><b class="n">2</b><h3>وافق على الخطاف</h3><p>بكتب السكربت والخطاف وأعرضهم عليك للموافقة قبل التنفيذ.</p></div>
+    <div class="step"><b class="n">3</b><h3>التنفيذ</h3><p>بصنع الفيديو: مقدم يتحدث للكاميرا، تجربة للمنتج، وكلام مكتوب مضبوط.</p></div>
+    <div class="step"><b class="n">4</b><h3>التسليم والتعديل</h3><p>تستلم الفيديو جاهز للنشر خلال 3 أيام، ومعاك تعديل واحد لو احتجت.</p></div>
+  </div>
+</section>
+
+<section class="wrap"><div class="cta">
+  <h2>جاهز نشوف منتجك في فيديو؟</h2>
+  <p class="sub">اطلب من كفيل، أو راسلني هناك بصور منتجك وأقولك أنسب خطاف ليه.</p>
+  <a class="btn" href="https://kafiil.com/service/265800" target="_blank" rel="noopener">اطلب فيديو دلوقتي</a>
+</div></section>
+
+<footer><div class="wrap"><span class="en">Muhamed Ghoneim</span> · محمد غنيم — AI UGC Creator<br>فيديوهات إعلانية قصيرة للمنتجات</div></footer>
+
+<script>
+const works=[
+ {id:'luma-glow',cat:'beauty',tag:'عناية وبشرة',title:'سيروم Luma Glow',desc:'منتج ببراند وليبل مقروء، تجربة نقطتين على الخد.',dur:'0:26'},
+ {id:'aria-lane-dress',cat:'fashion',tag:'أزياء',title:'فستان Aria Lane',desc:'تجربة لبس وحركة قماش قدام المراية.',dur:'0:15'},
+ {id:'foundation',cat:'beauty',tag:'عناية وبشرة',title:'كريم أساس',desc:'دمج طبقة خفيفة ونتيجة قريبة على البشرة.',dur:'0:29'},
+ {id:'setting-mist',cat:'beauty',tag:'عناية وبشرة',title:'سبراي تثبيت ميكب',desc:'رشة تثبيت بعد الميكب وخطاف مباشر.',dur:'0:26'},
+ {id:'velora-hair',cat:'beauty',tag:'عناية وبشرة',title:'زيت شعر Velora',desc:'نقط على الأطراف ولمعة في النهاية.',dur:'0:19'},
+ {id:'noelle-perfume',cat:'perfume',tag:'عطور',title:'عطر Noelle',desc:'رشة على المعصم والرقبة وبراند واضح.',dur:'0:21'},
+ {id:'electric-scrubber',cat:'home',tag:'منزل',title:'فرشاة تنظيف كهربائية',desc:'تجربة تنظيف حقيقية للزوايا والبلاط.',dur:'0:28'},
+ {id:'pulsepods',cat:'tech',tag:'تقنية ورياضة',title:'سماعات PulsePods',desc:'جري وتجربة ثبات السماعة في الأذن.',dur:'0:15'},
+ {id:'packing-cubes',cat:'travel',tag:'سفر وتنظيم',title:'شنط تنظيم سفر',desc:'سبعة أطقم ملابس في شنطة يد واحدة.',dur:'0:27'},
+ {id:'kids-coloring-book',cat:'kids',tag:'أطفال وكتب',title:'كتاب تلوين أطفال',desc:'أم تعرض الكتاب وطفل يلون بنفسه.',dur:'0:26'},
+ {id:'koffa-coffee',cat:'food',tag:'أكل ومشروبات',title:'قهوة KOFFA ROAST',desc:'صب على التلج وتذوق أمام الكاميرا.',dur:'0:21'},
+ {id:'pulse-lab-whey',cat:'sport',tag:'رياضة ومكملات',title:'بروتين Pulse Lab Whey',desc:'تحضير شيك بروتين بعد التمرين.',dur:'0:21'}
+];
+const cats=[['all','الكل'],['beauty','عناية وبشرة'],['fashion','أزياء'],['perfume','عطور'],['home','منزل'],['tech','تقنية ورياضة'],['travel','سفر وتنظيم'],['kids','أطفال وكتب'],['food','أكل ومشروبات'],['sport','رياضة ومكملات']];
+const grid=document.getElementById('grid'),filters=document.getElementById('filters');
+grid.innerHTML=works.map(w=>`<article class="card" data-cat="${w.cat}">
+ <div class="phone"><video src="videos/${w.id}.mp4" poster="posters/${w.id}.jpg" preload="none" playsinline></video>
+ <button class="play" aria-label="تشغيل ${w.title}"><span>▶</span></button><span class="dur">${w.dur}</span></div>
+ <div class="meta"><span class="tag">${w.tag}</span><h3>${w.title}</h3><p>${w.desc}</p></div></article>`).join('');
+filters.innerHTML=cats.map((c,i)=>`<button data-f="${c[0]}" class="${i?'':'on'}">${c[1]}</button>`).join('');
+filters.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ filters.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
+ document.querySelectorAll('.card').forEach(card=>card.classList.toggle('hide',b.dataset.f!=='all'&&card.dataset.cat!==b.dataset.f));});
+grid.addEventListener('click',e=>{const btn=e.target.closest('.play');const vid=e.target.closest('video');
+ const v=btn?btn.parentElement.querySelector('video'):vid;if(!v)return;
+ document.querySelectorAll('video').forEach(x=>{if(x!==v){x.pause();x.parentElement.querySelector('.play').style.display='grid';}});
+ if(v.paused){v.controls=true;v.play();v.parentElement.querySelector('.play').style.display='none';}
+ else{v.pause();v.parentElement.querySelector('.play').style.display='grid';}});
+document.querySelectorAll('video').forEach(v=>v.addEventListener('ended',()=>{v.controls=false;v.parentElement.querySelector('.play').style.display='grid';}));
+</script>
+</body>
+</html>
