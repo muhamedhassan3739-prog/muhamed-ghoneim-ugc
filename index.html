@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Muhamed Ghoneim | AI Video Ads Creator — فيديوهات إعلانية للمنتجات</title>
-<meta name="description" content="فيديوهات AI UGC إعلانية قصيرة للمنتجات: مقدم واقعي يتحدث للكاميرا، تجربة للمنتج، بداية قوية تشد الانتباه في أول 3 ثوانٍ وكلام مكتوب واضح.">
+<title>Muhamed Ghoneim | AI Video Ads Creator — Product Video Ads</title>
+<meta name="description" id="meta-desc" content="Short AI UGC product video ads: a realistic presenter talking to camera, a clear product demo, a strong first 3 seconds and readable captions.">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:image" content="logo.png">
@@ -61,7 +61,7 @@ h2{font-size:clamp(1.5rem,4vw,2.2rem);font-weight:900;text-align:center}
 .packs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
 .pack{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:32px 26px;text-align:center;position:relative}
 .pack.hot{border-color:var(--gold);box-shadow:0 18px 44px rgba(232,179,75,.14)}
-.pack .flag{position:absolute;top:-14px;inset-inline-start:50%;transform:translateX(50%);background:var(--gold);color:#1c1305;font-weight:800;font-size:.8rem;padding:3px 16px;border-radius:999px}
+.pack .flag{position:absolute;top:-14px;inset-inline-start:50%;transform:translateX(-50%);background:var(--gold);color:#1c1305;font-weight:800;font-size:.8rem;padding:3px 16px;border-radius:999px}
 .pack h3{font-size:1.15rem}
 .price{font-size:2.6rem;font-weight:900;color:var(--gold);font-family:'Inter';direction:ltr;margin:8px 0 2px}
 .old{color:var(--muted);text-decoration:line-through;font-family:'Inter';direction:ltr}
@@ -74,122 +74,138 @@ h2{font-size:clamp(1.5rem,4vw,2.2rem);font-weight:900;text-align:center}
 .cta{text-align:center;background:linear-gradient(135deg,#241a09,#171410);border:1px solid var(--gold);border-radius:26px;padding:52px 26px}
 footer{border-top:1px solid var(--line);padding:30px 0;text-align:center;color:var(--muted);font-size:.9rem}
 @media(max-width:560px){.grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}.hero{padding-top:46px}}
+html[dir="rtl"] .pack .flag{transform:translateX(50%)}
+.lang-btn{background:transparent;color:var(--gold2);border:1px solid var(--gold);font-weight:800;padding:9px 18px;border-radius:999px;cursor:pointer;font-family:inherit}
+.nav-actions{display:flex;gap:10px;align-items:center}
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
   <div class="logo"><img class="mg" src="logo.png" alt="Muhamed Ghoneim logo"><div><b class="en">Muhamed Ghoneim</b><small>محمد غنيم · AI Video Ads Creator</small></div></div>
-  <a class="btn" href="https://kafiil.com/service/266283" target="_blank" rel="noopener">اطلب فيديو</a>
+  <div class="nav-actions"><button class="lang-btn" id="lang-toggle" type="button">العربية</button><a class="btn" data-i18n="order" href="https://kafiil.com/service/266283" target="_blank" rel="noopener">Order a video</a></div>
 </div></header>
 
 <div class="wrap hero">
-  <span class="badge">AI UGC · إعلانات براندينج سينمائية</span>
-  <h1>فيديو إعلاني لمنتجك<br><span class="g">يوقف السكرول ويبيع</span></h1>
-  <p>ستايلين في مكان واحد: مقدم واقعي يتحدث للكاميرا ويجرب المنتج، أو إعلان براندينج سينمائي فاخر من غير مقدم. بداية قوية تشد الانتباه في أول 3 ثوانٍ، جاهز لتيك توك وريلز وفيسبوك، من غير تصوير ومن غير ما تبعت المنتج نفسه.</p>
-  <a class="btn" href="#works">شاهد العينات</a>
-  <a class="btn ghost" href="#packages">الباقات والأسعار</a>
-  <div class="creator"><img src="logo.png" alt="Muhamed Ghoneim logo"><span>صناعة <b class="en">Muhamed Ghoneim</b> · <b>محمد غنيم</b> — AI Video Ads Creator</span></div>
+  <span class="badge" data-i18n="badge">AI UGC · Cinematic Branding Ads</span>
+  <h1><span data-i18n="h1a">A video ad for your product</span><br><span class="g" data-i18n="h1b">that stops the scroll and sells</span></h1>
+  <p data-i18n="hero">Two styles in one place: a realistic presenter talking to camera and demoing your product, or a premium cinematic branding ad with no presenter. A strong opening that grabs attention in the first 3 seconds, ready for TikTok, Reels and Facebook — no filming, and no need to ship your product.</p>
+  <a class="btn" data-i18n="see" href="#works">See the samples</a>
+  <a class="btn ghost" data-i18n="packsBtn" href="#packages">Packages &amp; prices</a>
+  <div class="creator"><img src="logo.png" alt="Muhamed Ghoneim logo"><span><span data-i18n="by">By</span> <b class="en">Muhamed Ghoneim</b> · <b>محمد غنيم</b> — AI Video Ads Creator</span></div>
   <div class="stats">
-    <div class="stat"><b>20</b><span>عينة فيديو</span></div>
-    <div class="stat"><b>13</b><span>مجالات منتجات</span></div>
-    <div class="stat"><b>9:16</b><span>جاهز لتيك توك وريلز</span></div>
-    <div class="stat"><b>3</b><span>أيام للتسليم</span></div>
+    <div class="stat"><b>20</b><span data-i18n="stat1">video samples</span></div>
+    <div class="stat"><b>13</b><span data-i18n="stat2">product fields</span></div>
+    <div class="stat"><b>9:16</b><span data-i18n="stat3">ready for TikTok &amp; Reels</span></div>
+    <div class="stat"><b>3</b><span data-i18n="stat4">days delivery</span></div>
   </div>
 </div>
 
 <section id="works" class="wrap">
-  <h2>العينات</h2>
-  <p class="sub">عشرون عينة في ثلاثة عشر مجالًا: UGC بمقدم واقعي وإعلانات براندينج سينمائية. دوس على أي فيديو عشان يشتغل بالصوت.</p>
+  <h2 data-i18n="works">Samples</h2>
+  <p class="sub" data-i18n="worksSub">Twenty samples across thirteen categories: presenter-led UGC and cinematic branding ads. Tap any video to play it with sound.</p>
   <div class="filters" id="filters"></div>
   <div class="grid" id="grid"></div>
 </section>
 
 <section id="packages" class="wrap">
-  <h2>الباقات والأسعار</h2>
-  <p class="sub">سعر إطلاق خاص لأول طلبات، وبعده يرجع السعر الأساسي. كل باقة تشمل فكرة وكلام مكتوب على الشاشة وتعديل واحد.</p>
+  <h2 data-i18n="packages">Packages &amp; prices</h2>
+  <p class="sub" data-i18n="packsSub">Special launch pricing for the first orders, then back to the standard price. Every package includes the concept, on-screen captions and one revision.</p>
   <div class="packs">
     <div class="pack">
-      <h3>فيديو واحد</h3>
+      <h3 data-i18n="p1">One video</h3>
       <div class="price">$35</div><div class="old">$45</div>
-      <ul><li>فيديو عمودي 9:16 حتى 30 ثانية</li><li>بداية قوية تشد الانتباه في أول 3 ثوانٍ</li><li>تجربة للمنتج أمام الكاميرا</li><li>كلام مكتوب واضح</li><li>تعديل واحد</li><li>تسليم خلال 3 أيام</li></ul>
-      <a class="btn" href="https://kafiil.com/service/266283" target="_blank" rel="noopener">اطلب فيديو</a>
+      <ul><li data-i18n="li1">Vertical 9:16 video, up to 30 seconds</li><li data-i18n="li2">Strong opening that grabs attention in the first 3 seconds</li><li data-i18n="li3">Product demo on camera</li><li data-i18n="li4">Clear on-screen captions</li><li data-i18n="li5">One revision</li><li data-i18n="li6">Delivery within 3 days</li></ul>
+      <a class="btn" href="https://kafiil.com/service/266283" target="_blank" rel="noopener" data-i18n="order">Order a video</a>
     </div>
     <div class="pack hot">
-      <span class="flag">الأكثر قيمة</span>
-      <h3>ثلاثة فيديوهات</h3>
+      <span class="flag" data-i18n="best">Best value</span>
+      <h3 data-i18n="p2">Three videos</h3>
       <div class="price">$95</div><div class="old">$135</div>
-      <ul><li>3 فيديوهات بثلاث بدايات مختلفة</li><li>نفس المنتج بزوايا بيع متنوعة</li><li>كلام مكتوب واضح في كل فيديو</li><li>جولة تعديل واحدة</li><li>تسليم خلال 3 أيام</li></ul>
-      <a class="btn" href="https://kafiil.com/service/266283" target="_blank" rel="noopener">اطلب باقة الثلاثة</a>
+      <ul><li data-i18n="li7">3 videos with three different openings</li><li data-i18n="li8">Same product, varied selling angles</li><li data-i18n="li9">Clear captions in every video</li><li data-i18n="li10">One revision round</li><li data-i18n="li11">Delivery within 3 days</li></ul>
+      <a class="btn" href="https://kafiil.com/service/266283" target="_blank" rel="noopener" data-i18n="order3">Order the 3-video pack</a>
     </div>
     <div class="pack">
-      <h3>خمسة فيديوهات</h3>
+      <h3 data-i18n="p3">Five videos</h3>
       <div class="price">$180</div><div class="old">$225</div>
-      <ul><li>5 فيديوهات بخمس بدايات مختلفة للاختبار</li><li>نسخ سكربت متنوعة لنفس المنتج</li><li>كلام مكتوب واضح في كل فيديو</li><li>جولة تعديل واحدة</li><li>تسليم خلال 3 أيام</li></ul>
-      <a class="btn" href="https://kafiil.com/service/266283" target="_blank" rel="noopener">اطلب باقة الخمسة</a>
+      <ul><li data-i18n="li12">5 videos with five different openings to test</li><li data-i18n="li13">Varied script versions for the same product</li><li data-i18n="li14">Clear captions in every video</li><li data-i18n="li15">One revision round</li><li data-i18n="li16">Delivery within 3 days</li></ul>
+      <a class="btn" href="https://kafiil.com/service/266283" target="_blank" rel="noopener" data-i18n="order5">Order the 5-video pack</a>
     </div>
   </div>
 </section>
 
 <section class="wrap">
-  <h2>طريقة الشغل</h2>
-  <p class="sub">أربع خطوات بسيطة من أول رسالة لحد التسليم.</p>
+  <h2 data-i18n="how">How it works</h2>
+  <p class="sub" data-i18n="howSub">Four simple steps from your first message to delivery.</p>
   <div class="steps">
-    <div class="step"><b class="n">1</b><h3>ابعت منتجك</h3><p>صور واضحة للمنتج والليبل مقروء، واسم المنتج وأهم فايدة والعميل المستهدف.</p></div>
-    <div class="step"><b class="n">2</b><h3>الفكرة والكلام</h3><p>بكتب فكرة الفيديو والكلام اللي هيتقال عن منتجك قبل التنفيذ.</p></div>
-    <div class="step"><b class="n">3</b><h3>التنفيذ</h3><p>بصنع الفيديو: مقدم يتحدث للكاميرا، تجربة للمنتج، وكلام مكتوب مضبوط.</p></div>
-    <div class="step"><b class="n">4</b><h3>التسليم والتعديل</h3><p>تستلم الفيديو جاهز للنشر خلال 3 أيام، ومعاك تعديل واحد لو احتجت.</p></div>
+    <div class="step"><b class="n">1</b><h3 data-i18n="s1">Send your product</h3><p data-i18n="s1d">Clear product photos with a readable label, the product name, its key benefit and your target customer.</p></div>
+    <div class="step"><b class="n">2</b><h3 data-i18n="s2">Concept &amp; script</h3><p data-i18n="s2d">I write the video concept and the exact words that will be said about your product before production.</p></div>
+    <div class="step"><b class="n">3</b><h3 data-i18n="s3">Production</h3><p data-i18n="s3d">I create the video: a presenter talking to camera, a product demo and accurate captions.</p></div>
+    <div class="step"><b class="n">4</b><h3 data-i18n="s4">Delivery &amp; revision</h3><p data-i18n="s4d">You receive the video ready to publish within 3 days, with one revision included if you need it.</p></div>
   </div>
 </section>
 
 <section class="wrap"><div class="cta">
-  <h2>جاهز نشوف منتجك في فيديو؟</h2>
-  <p class="sub">اطلب من كفيل، أو كلمني واتساب بصور منتجك وأقولك أنسب بداية وفكرة ليه.</p>
-  <a class="btn" href="https://kafiil.com/service/266283" target="_blank" rel="noopener">اطلب فيديو دلوقتي</a>
-  <a class="btn ghost" href="https://wa.me/201228443438?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88%20UGC%20%D9%84%D9%85%D9%86%D8%AA%D8%AC%D9%8A" target="_blank" rel="noopener">واتساب: <span class="en" dir="ltr">01228443438</span></a>
-  <a class="btn ghost" href="tel:+201555800063">مكالمات: <span class="en" dir="ltr">01555800063</span></a>
+  <h2 data-i18n="cta">Ready to see your product in a video?</h2>
+  <p class="sub" data-i18n="ctaSub">Order on Kafiil, or message me on WhatsApp with your product photos and I will tell you the best opening and concept for it.</p>
+  <a class="btn" href="https://kafiil.com/service/266283" target="_blank" rel="noopener" data-i18n="orderNow">Order a video now</a>
+  <a class="btn ghost" href="https://wa.me/201228443438?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D9%81%D9%8A%D8%AF%D9%8A%D9%88%20UGC%20%D9%84%D9%85%D9%86%D8%AA%D8%AC%D9%8A" target="_blank" rel="noopener" ><span data-i18n="whats">WhatsApp: </span><span class="en" dir="ltr">01228443438</span></a>
+  <a class="btn ghost" href="tel:+201555800063" ><span data-i18n="calls">Calls: </span><span class="en" dir="ltr">01555800063</span></a>
 </div></section>
 
-<footer><div class="wrap"><span class="en">Muhamed Ghoneim</span> · محمد غنيم — AI Video Ads Creator<br>فيديوهات إعلانية قصيرة للمنتجات</div></footer>
+<footer><div class="wrap"><span class="en">Muhamed Ghoneim</span> · محمد غنيم — AI Video Ads Creator<br><span data-i18n="foot">Short product video ads</span></div></footer>
 
 <script>
+const I18N={
+en:{title:'Muhamed Ghoneim | AI Video Ads Creator — Product Video Ads',desc:'Short AI UGC product video ads: a realistic presenter talking to camera, a clear product demo, a strong first 3 seconds and readable captions.',toggle:'العربية',order:'Order a video',badge:'AI UGC · Cinematic Branding Ads',h1a:'A video ad for your product',h1b:'that stops the scroll and sells',hero:'Two styles in one place: a realistic presenter talking to camera and demoing your product, or a premium cinematic branding ad with no presenter. A strong opening that grabs attention in the first 3 seconds, ready for TikTok, Reels and Facebook — no filming, and no need to ship your product.',see:'See the samples',packsBtn:'Packages & prices',by:'By',stat1:'video samples',stat2:'product categories',stat3:'ready for TikTok & Reels',stat4:'day delivery',works:'Samples',worksSub:'Twenty samples across thirteen categories: presenter-led UGC and cinematic branding ads. Tap any video to play it with sound.',packages:'Packages & prices',packsSub:'Special launch pricing for the first orders, then back to the standard price. Every package includes the concept, on-screen captions and one revision.',p1:'One video',best:'Best value',p2:'Three videos',p3:'Five videos',order3:'Order the 3-video pack',order5:'Order the 5-video pack',how:'How it works',howSub:'Four simple steps from your first message to delivery.',s1:'Send your product',s1d:'Clear product photos with a readable label, the product name, its key benefit and your target customer.',s2:'Concept & script',s2d:'I write the video concept and the exact words that will be said about your product before production.',s3:'Production',s3d:'I create the video: a presenter talking to camera, a product demo and accurate captions.',s4:'Delivery & revision',s4d:'You receive the video ready to publish within 3 days, with one revision included if you need it.',cta:'Ready to see your product in a video?',ctaSub:'Order on Kafiil, or message me on WhatsApp with your product photos and I will tell you the best opening and concept for it.',orderNow:'Order a video now',whats:'WhatsApp: ',calls:'Calls: ',foot:'Short product video ads',play:'Play ',
+li1:'Vertical 9:16 video, up to 30 seconds',li2:'Strong opening that grabs attention in the first 3 seconds',li3:'Product demo on camera',li4:'Clear on-screen captions',li5:'One revision',li6:'Delivery within 3 days',li7:'3 videos with three different openings',li8:'Same product, varied selling angles',li9:'Clear captions in every video',li10:'One revision round',li11:'Delivery within 3 days',li12:'5 videos with five different openings to test',li13:'Varied script versions for the same product',li14:'Clear captions in every video',li15:'One revision round',li16:'Delivery within 3 days'},
+ar:{title:'Muhamed Ghoneim | AI Video Ads Creator — فيديوهات إعلانية للمنتجات',desc:'فيديوهات AI UGC إعلانية قصيرة للمنتجات: مقدم واقعي يتحدث للكاميرا، تجربة للمنتج، بداية قوية تشد الانتباه في أول 3 ثوانٍ وكلام مكتوب واضح.',toggle:'English',order:'اطلب فيديو',badge:'AI UGC · إعلانات براندينج سينمائية',h1a:'فيديو إعلاني لمنتجك',h1b:'يوقف السكرول ويبيع',hero:'ستايلين في مكان واحد: مقدم واقعي يتحدث للكاميرا ويجرب المنتج، أو إعلان براندينج سينمائي فاخر من غير مقدم. بداية قوية تشد الانتباه في أول 3 ثوانٍ، جاهز لتيك توك وريلز وفيسبوك، من غير تصوير ومن غير ما تبعت المنتج نفسه.',see:'شاهد العينات',packsBtn:'الباقات والأسعار',by:'صناعة',stat1:'عينة فيديو',stat2:'مجالات منتجات',stat3:'جاهز لتيك توك وريلز',stat4:'أيام للتسليم',works:'العينات',worksSub:'عشرون عينة في ثلاثة عشر مجالًا: UGC بمقدم واقعي وإعلانات براندينج سينمائية. دوس على أي فيديو عشان يشتغل بالصوت.',packages:'الباقات والأسعار',packsSub:'سعر إطلاق خاص لأول طلبات، وبعده يرجع السعر الأساسي. كل باقة تشمل فكرة وكلام مكتوب على الشاشة وتعديل واحد.',p1:'فيديو واحد',best:'الأكثر قيمة',p2:'ثلاثة فيديوهات',p3:'خمسة فيديوهات',order3:'اطلب باقة الثلاثة',order5:'اطلب باقة الخمسة',how:'طريقة الشغل',howSub:'أربع خطوات بسيطة من أول رسالة لحد التسليم.',s1:'ابعت منتجك',s1d:'صور واضحة للمنتج والليبل مقروء، واسم المنتج وأهم فايدة والعميل المستهدف.',s2:'الفكرة والكلام',s2d:'بكتب فكرة الفيديو والكلام اللي هيتقال عن منتجك قبل التنفيذ.',s3:'التنفيذ',s3d:'بصنع الفيديو: مقدم يتحدث للكاميرا، تجربة للمنتج، وكلام مكتوب مضبوط.',s4:'التسليم والتعديل',s4d:'تستلم الفيديو جاهز للنشر خلال 3 أيام، ومعاك تعديل واحد لو احتجت.',cta:'جاهز نشوف منتجك في فيديو؟',ctaSub:'اطلب من كفيل، أو كلمني واتساب بصور منتجك وأقولك أنسب بداية وفكرة ليه.',orderNow:'اطلب فيديو دلوقتي',whats:'واتساب: ',calls:'مكالمات: ',foot:'فيديوهات إعلانية قصيرة للمنتجات',play:'تشغيل ',
+li1:'فيديو عمودي 9:16 حتى 30 ثانية',li2:'بداية قوية تشد الانتباه في أول 3 ثوانٍ',li3:'تجربة للمنتج أمام الكاميرا',li4:'كلام مكتوب واضح',li5:'تعديل واحد',li6:'تسليم خلال 3 أيام',li7:'3 فيديوهات بثلاث بدايات مختلفة',li8:'نفس المنتج بزوايا بيع متنوعة',li9:'كلام مكتوب واضح في كل فيديو',li10:'جولة تعديل واحدة',li11:'تسليم خلال 3 أيام',li12:'5 فيديوهات بخمس بدايات مختلفة للاختبار',li13:'نسخ سكربت متنوعة لنفس المنتج',li14:'كلام مكتوب واضح في كل فيديو',li15:'جولة تعديل واحدة',li16:'تسليم خلال 3 أيام'}};
 const works=[
- {id:'luma-glow',cat:'beauty',tag:'عناية وبشرة',title:'سيروم Luma Glow',desc:'منتج ببراند وليبل مقروء، تجربة نقطتين على الخد.',dur:'0:26'},
- {id:'aria-lane-dress',cat:'fashion',tag:'أزياء',title:'فستان Aria Lane',desc:'تجربة لبس وحركة قماش قدام المراية.',dur:'0:15'},
- {id:'foundation',cat:'beauty',tag:'عناية وبشرة',title:'كريم أساس',desc:'دمج طبقة خفيفة ونتيجة قريبة على البشرة.',dur:'0:29'},
- {id:'setting-mist',cat:'beauty',tag:'عناية وبشرة',title:'سبراي تثبيت ميكب',desc:'رشة تثبيت بعد الميكب وبداية مباشرة.',dur:'0:26'},
- {id:'velora-hair',cat:'beauty',tag:'عناية وبشرة',title:'زيت شعر Velora',desc:'نقط على الأطراف ولمعة في النهاية.',dur:'0:19'},
- {id:'noelle-perfume',cat:'perfume',tag:'عطور',title:'عطر Noelle',desc:'رشة على المعصم والرقبة وبراند واضح.',dur:'0:21'},
- {id:'electric-scrubber',cat:'home',tag:'منزل',title:'فرشاة تنظيف كهربائية',desc:'تجربة تنظيف حقيقية للزوايا والبلاط.',dur:'0:28'},
- {id:'pulsepods',cat:'tech',tag:'تقنية ورياضة',title:'سماعات PulsePods',desc:'جري وتجربة ثبات السماعة في الأذن.',dur:'0:15'},
- {id:'packing-cubes',cat:'travel',tag:'سفر وتنظيم',title:'شنط تنظيم سفر',desc:'سبعة أطقم ملابس في شنطة يد واحدة.',dur:'0:27'},
- {id:'kids-coloring-book',cat:'kids',tag:'أطفال وكتب',title:'كتاب تلوين أطفال',desc:'أم تعرض الكتاب وطفل يلون بنفسه.',dur:'0:26'},
- {id:'koffa-coffee',cat:'food',tag:'أكل ومشروبات',title:'قهوة KOFFA ROAST',desc:'صب على التلج وتذوق أمام الكاميرا.',dur:'0:21'},
- {id:'pulse-lab-whey',cat:'sport',tag:'رياضة ومكملات',title:'بروتين Pulse Lab Whey',desc:'تحضير شيك بروتين بعد التمرين.',dur:'0:21'},
- {id:'ember-oak-burger',cat:'food',tag:'براندينج سينمائي',title:'برجر Ember & Oak',desc:'نار وجبنة سايحة وشعار Taste the Fire.',dur:'0:20'},
- {id:'orocao-chocolate',cat:'food',tag:'براندينج سينمائي',title:'شوكولاتة Orocao',desc:'صب وكسر شوكولاتة داكنة فاخرة.',dur:'0:20'},
- {id:'solara-drink',cat:'food',tag:'براندينج سينمائي',title:'مشروب Solara',desc:'رشات وتلج وبرتقال وشعار Feel the Spark.',dur:'0:20'},
- {id:'voltara-car',cat:'cars',tag:'سيارات',title:'سيارة Voltara الكهربائية',desc:'قيادة ليلية سينمائية في شوارع النيون.',dur:'0:20'},
- {id:'vestra-hoodie',cat:'fashion',tag:'براندينج سينمائي',title:'هودي Vestra',desc:'ستريت وير رجالي في إضاءة الغروب.',dur:'0:20'},
- {id:'azure-heights',cat:'realestate',tag:'عقارات فاخرة',title:'برج Azure Heights',desc:'برج سكني على البحر وروف وحمام سباحة وقت الغروب.',dur:'0:20'},
- {id:'lumiere-dental',cat:'clinic',tag:'عيادات',title:'عيادة Lumière Dental',desc:'ابتسامة واثقة وعيادة حديثة وشرح بالأشعة.',dur:'0:20'},
- {id:'aurum-chrono-watch',cat:'luxury',tag:'ساعات فاخرة',title:'ساعة Aurum Chrono',desc:'ماكرو تروس وحزام فاخر وشعار Own every second.',dur:'0:20'}
+ {id:'luma-glow',cat:'beauty',dur:'0:26',en:{tag:'Beauty & skincare',title:'Luma Glow Serum',desc:'A branded product with a readable label; two drops applied to the cheek.'},ar:{tag:'عناية وبشرة',title:'سيروم Luma Glow',desc:'منتج ببراند وليبل مقروء، تجربة نقطتين على الخد.'}},
+ {id:'aria-lane-dress',cat:'fashion',dur:'0:15',en:{tag:'Fashion',title:'Aria Lane Dress',desc:'Try-on and fabric movement in front of the mirror.'},ar:{tag:'أزياء',title:'فستان Aria Lane',desc:'تجربة لبس وحركة قماش قدام المراية.'}},
+ {id:'foundation',cat:'beauty',dur:'0:29',en:{tag:'Beauty & skincare',title:'Foundation',desc:'Blending a light layer with a close-up result on skin.'},ar:{tag:'عناية وبشرة',title:'كريم أساس',desc:'دمج طبقة خفيفة ونتيجة قريبة على البشرة.'}},
+ {id:'setting-mist',cat:'beauty',dur:'0:26',en:{tag:'Beauty & skincare',title:'Makeup Setting Mist',desc:'A setting spray after makeup with a direct opening.'},ar:{tag:'عناية وبشرة',title:'سبراي تثبيت ميكب',desc:'رشة تثبيت بعد الميكب وبداية مباشرة.'}},
+ {id:'velora-hair',cat:'beauty',dur:'0:19',en:{tag:'Beauty & skincare',title:'Velora Hair Elixir',desc:'Drops on the ends and shine in the final shot.'},ar:{tag:'عناية وبشرة',title:'زيت شعر Velora',desc:'نقط على الأطراف ولمعة في النهاية.'}},
+ {id:'noelle-perfume',cat:'perfume',dur:'0:21',en:{tag:'Perfume',title:'Noelle Perfume',desc:'A spray on wrist and neck with a clear brand.'},ar:{tag:'عطور',title:'عطر Noelle',desc:'رشة على المعصم والرقبة وبراند واضح.'}},
+ {id:'electric-scrubber',cat:'home',dur:'0:28',en:{tag:'Home',title:'Electric Scrubber',desc:'A real cleaning demo on corners and tiles.'},ar:{tag:'منزل',title:'فرشاة تنظيف كهربائية',desc:'تجربة تنظيف حقيقية للزوايا والبلاط.'}},
+ {id:'pulsepods',cat:'tech',dur:'0:15',en:{tag:'Tech & sport',title:'PulsePods Earbuds',desc:'Running while testing how securely the earbuds stay in.'},ar:{tag:'تقنية ورياضة',title:'سماعات PulsePods',desc:'جري وتجربة ثبات السماعة في الأذن.'}},
+ {id:'packing-cubes',cat:'travel',dur:'0:27',en:{tag:'Travel & organization',title:'Packing Cubes',desc:'Seven outfits in one carry-on bag.'},ar:{tag:'سفر وتنظيم',title:'شنط تنظيم سفر',desc:'سبعة أطقم ملابس في شنطة يد واحدة.'}},
+ {id:'kids-coloring-book',cat:'kids',dur:'0:26',en:{tag:'Kids & books',title:'Kids Coloring Book',desc:'A mom presents the book and a child colors it himself.'},ar:{tag:'أطفال وكتب',title:'كتاب تلوين أطفال',desc:'أم تعرض الكتاب وطفل يلون بنفسه.'}},
+ {id:'koffa-coffee',cat:'food',dur:'0:21',en:{tag:'Food & drinks',title:'KOFFA ROAST Coffee',desc:'Poured over ice and tasted on camera.'},ar:{tag:'أكل ومشروبات',title:'قهوة KOFFA ROAST',desc:'صب على التلج وتذوق أمام الكاميرا.'}},
+ {id:'pulse-lab-whey',cat:'sport',dur:'0:21',en:{tag:'Sport & supplements',title:'Pulse Lab Whey Protein',desc:'Preparing a protein shake after training.'},ar:{tag:'رياضة ومكملات',title:'بروتين Pulse Lab Whey',desc:'تحضير شيك بروتين بعد التمرين.'}},
+ {id:'ember-oak-burger',cat:'food',dur:'0:20',en:{tag:'Cinematic branding',title:'Ember & Oak Burger',desc:'Fire, melting cheese and the tagline Taste the Fire.'},ar:{tag:'براندينج سينمائي',title:'برجر Ember & Oak',desc:'نار وجبنة سايحة وشعار Taste the Fire.'}},
+ {id:'orocao-chocolate',cat:'food',dur:'0:20',en:{tag:'Cinematic branding',title:'Orocao Chocolate',desc:'Pouring and breaking premium dark chocolate.'},ar:{tag:'براندينج سينمائي',title:'شوكولاتة Orocao',desc:'صب وكسر شوكولاتة داكنة فاخرة.'}},
+ {id:'solara-drink',cat:'food',dur:'0:20',en:{tag:'Cinematic branding',title:'Solara Drink',desc:'Splashes, ice, orange and the tagline Feel the Spark.'},ar:{tag:'براندينج سينمائي',title:'مشروب Solara',desc:'رشات وتلج وبرتقال وشعار Feel the Spark.'}},
+ {id:'voltara-car',cat:'cars',dur:'0:20',en:{tag:'Cars',title:'Voltara Electric Car',desc:'A cinematic night drive through neon streets.'},ar:{tag:'سيارات',title:'سيارة Voltara الكهربائية',desc:'قيادة ليلية سينمائية في شوارع النيون.'}},
+ {id:'vestra-hoodie',cat:'fashion',dur:'0:20',en:{tag:'Cinematic branding',title:'Vestra Hoodie',desc:'Men's streetwear in sunset light.'},ar:{tag:'براندينج سينمائي',title:'هودي Vestra',desc:'ستريت وير رجالي في إضاءة الغروب.'}},
+ {id:'azure-heights',cat:'realestate',dur:'0:20',en:{tag:'Luxury real estate',title:'Azure Heights Tower',desc:'A seafront residential tower, rooftop and pool at sunset.'},ar:{tag:'عقارات فاخرة',title:'برج Azure Heights',desc:'برج سكني على البحر وروف وحمام سباحة وقت الغروب.'}},
+ {id:'lumiere-dental',cat:'clinic',dur:'0:20',en:{tag:'Clinics',title:'Lumière Dental Clinic',desc:'A confident smile, a modern clinic and an X-ray explanation.'},ar:{tag:'عيادات',title:'عيادة Lumière Dental',desc:'ابتسامة واثقة وعيادة حديثة وشرح بالأشعة.'}},
+ {id:'aurum-chrono-watch',cat:'luxury',dur:'0:20',en:{tag:'Luxury watches',title:'Aurum Chrono Watch',desc:'Macro gears, a premium strap and the tagline Own every second.'},ar:{tag:'ساعات فاخرة',title:'ساعة Aurum Chrono',desc:'ماكرو تروس وحزام فاخر وشعار Own every second.'}}
 ];
-const cats=[['all','الكل'],['beauty','عناية وبشرة'],['fashion','أزياء'],['perfume','عطور'],['home','منزل'],['tech','تقنية ورياضة'],['travel','سفر وتنظيم'],['kids','أطفال وكتب'],['food','أكل ومشروبات'],['sport','رياضة ومكملات'],['cars','سيارات'],['realestate','عقارات'],['clinic','عيادات'],['luxury','ساعات فاخرة']];
+const cats={en:[['all','All'],['beauty','Beauty & skincare'],['fashion','Fashion'],['perfume','Perfume'],['home','Home'],['tech','Tech & sport'],['travel','Travel & organization'],['kids','Kids & books'],['food','Food & drinks'],['sport','Sport & supplements'],['cars','Cars'],['realestate','Real estate'],['clinic','Clinics'],['luxury','Luxury watches']],
+ar:[['all','الكل'],['beauty','عناية وبشرة'],['fashion','أزياء'],['perfume','عطور'],['home','منزل'],['tech','تقنية ورياضة'],['travel','سفر وتنظيم'],['kids','أطفال وكتب'],['food','أكل ومشروبات'],['sport','رياضة ومكملات'],['cars','سيارات'],['realestate','عقارات'],['clinic','عيادات'],['luxury','ساعات فاخرة']]};
 const grid=document.getElementById('grid'),filters=document.getElementById('filters');
-grid.innerHTML=works.map(w=>`<article class="card" data-cat="${w.cat}">
+let lang=localStorage.getItem('lang')==='ar'?'ar':'en',activeFilter='all';
+function render(){
+ const t=I18N[lang];
+ document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+ document.title=t.title;document.getElementById('meta-desc').content=t.desc;
+ document.getElementById('lang-toggle').textContent=t.toggle;
+ document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.dataset.i18n;if(t[k]!==undefined)el.textContent=t[k];});
+ grid.innerHTML=works.map(w=>`<article class="card${activeFilter!=='all'&&w.cat!==activeFilter?' hide':''}" data-cat="${w.cat}">
  <div class="phone"><video src="videos/${w.id}.mp4" poster="posters/${w.id}.jpg" preload="none" playsinline></video>
- <button class="play" aria-label="تشغيل ${w.title}"><span>▶</span></button><span class="dur">${w.dur}</span></div>
- <div class="meta"><span class="tag">${w.tag}</span><h3>${w.title}</h3><p>${w.desc}</p></div></article>`).join('');
-filters.innerHTML=cats.map((c,i)=>`<button data-f="${c[0]}" class="${i?'':'on'}">${c[1]}</button>`).join('');
-filters.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
- filters.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));
- document.querySelectorAll('.card').forEach(card=>card.classList.toggle('hide',b.dataset.f!=='all'&&card.dataset.cat!==b.dataset.f));});
+ <button class="play" aria-label="${t.play}${w[lang].title}"><span>▶</span></button><span class="dur">${w.dur}</span></div>
+ <div class="meta"><span class="tag">${w[lang].tag}</span><h3>${w[lang].title}</h3><p>${w[lang].desc}</p></div></article>`).join('');
+ filters.innerHTML=cats[lang].map(c=>`<button data-f="${c[0]}" class="${c[0]===activeFilter?'on':''}">${c[1]}</button>`).join('');
+}
+document.getElementById('lang-toggle').addEventListener('click',()=>{lang=lang==='en'?'ar':'en';localStorage.setItem('lang',lang);render();});
+filters.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;activeFilter=b.dataset.f;render();});
 grid.addEventListener('click',e=>{const btn=e.target.closest('.play');const vid=e.target.closest('video');
  const v=btn?btn.parentElement.querySelector('video'):vid;if(!v)return;
  document.querySelectorAll('video').forEach(x=>{if(x!==v){x.pause();x.parentElement.querySelector('.play').style.display='grid';}});
  if(v.paused){v.controls=true;v.play();v.parentElement.querySelector('.play').style.display='none';}
  else{v.pause();v.parentElement.querySelector('.play').style.display='grid';}});
-document.querySelectorAll('video').forEach(v=>v.addEventListener('ended',()=>{v.controls=false;v.parentElement.querySelector('.play').style.display='grid';}));
+render();
 </script>
 </body>
 </html>
