@@ -64,16 +64,20 @@ h2{font-size:clamp(1.6rem,4vw,2.35rem);font-weight:900;line-height:1.3;text-alig
 .card:hover{transform:translateY(-6px);border-color:rgba(232,179,75,.65);box-shadow:var(--shadow),var(--shadow-gold)}
 .phone{position:relative;aspect-ratio:9/16;background:#000;overflow:hidden}
 .phone video{width:100%;height:100%;object-fit:cover;display:block}
-.play{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(transparent 52%,rgba(0,0,0,.58));cursor:pointer;border:0;width:100%;transition:background .25s ease}
+.play{position:absolute;inset:0;z-index:2;display:grid;place-items:center;background:linear-gradient(transparent 52%,rgba(0,0,0,.58));cursor:pointer;border:0;width:100%;transition:background .25s ease;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .play:hover{background:linear-gradient(transparent 42%,rgba(0,0,0,.66))}
 .play span{width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--gold));display:grid;place-items:center;font-size:1.35rem;color:#1c1305;padding-inline-start:5px;box-shadow:0 14px 32px rgba(0,0,0,.45),0 0 0 6px rgba(232,179,75,.14);transition:transform .25s ease,box-shadow .25s ease}
 .play:hover span{transform:scale(1.08);box-shadow:0 18px 38px rgba(0,0,0,.5),0 0 0 9px rgba(232,179,75,.18)}
-.dur{position:absolute;bottom:12px;inset-inline-start:12px;background:rgba(0,0,0,.74);backdrop-filter:blur(4px);padding:3px 11px;border-radius:999px;font-size:.8rem;font-family:'Inter',sans-serif;direction:ltr;color:#fff}
+.dur{position:absolute;z-index:3;pointer-events:none;bottom:12px;inset-inline-start:12px;background:rgba(0,0,0,.74);backdrop-filter:blur(4px);padding:3px 11px;border-radius:999px;font-size:.8rem;font-family:'Inter',sans-serif;direction:ltr;color:#fff}
 .meta{padding:18px 19px 21px}
 .tag{display:inline-block;background:rgba(232,179,75,.12);border:1px solid rgba(232,179,75,.22);color:var(--gold2);font-size:.76rem;font-weight:700;padding:3px 12px;border-radius:999px;margin-bottom:10px;line-height:1.5}
 .meta h3{font-size:1.06rem;font-weight:800;line-height:1.45;margin-bottom:5px}
 .meta p{color:var(--muted);font-size:.9rem;line-height:1.65}
 .hide{display:none}
+.play.loading{background:linear-gradient(transparent 35%,rgba(0,0,0,.68))}
+.play.loading span{font-size:0;padding-inline-start:0;background:rgba(7,6,5,.55);border:3px solid rgba(243,223,174,.35);border-top-color:var(--gold2);box-shadow:0 14px 32px rgba(0,0,0,.45);animation:play-spin .8s linear infinite}
+.play.error span{padding-inline-start:0;font-size:1.7rem;font-weight:800}
+@keyframes play-spin{to{transform:rotate(360deg)}}
 .packs{display:grid;grid-template-columns:repeat(auto-fit,minmax(268px,1fr));gap:24px;align-items:stretch}
 .pack{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:24px;padding:36px 28px 32px;text-align:center;position:relative;display:flex;flex-direction:column;transition:transform .28s ease,border-color .28s ease,box-shadow .28s ease;box-shadow:0 12px 30px rgba(0,0,0,.28)}
 .pack:hover{transform:translateY(-5px);border-color:rgba(232,179,75,.55);box-shadow:var(--shadow)}
@@ -252,9 +256,9 @@ body{overflow-x:clip}
 
 <script>
 const I18N={
-en:{title:'Muhamed Ghoneim | AI Video Ads Creator — Product Video Ads',desc:'Short AI UGC product video ads: a realistic presenter talking to camera, a clear product demo, a strong first 3 seconds and readable captions.',toggle:'العربية',order:'Order a video',badge:'AI UGC · Cinematic Branding Ads',h1a:'A video ad for your product',h1b:'that stops the scroll and sells',hero:'Two styles in one place: a realistic presenter talking to camera and demoing your product, or a premium cinematic branding ad with no presenter. A strong opening that grabs attention in the first 3 seconds, ready for TikTok, Reels and Facebook — no filming, and no need to ship your product.',see:'See the samples',packsBtn:'Packages & prices',by:'By',stat1:'video samples',stat2:'product categories',stat3:'ready for TikTok & Reels',stat4:'day delivery',works:'Samples',worksSub:'Twenty samples across thirteen categories: presenter-led UGC and cinematic branding ads. Tap any video to play it with sound.',packages:'Packages & prices',packsSub:'Special launch pricing for the first orders, then back to the standard price. Every package includes the concept, on-screen captions and one revision.',p1:'One video',best:'Best value',p2:'Three videos',p3:'Five videos',order3:'Order the 3-video pack',order5:'Order the 5-video pack',how:'How it works',howSub:'Four simple steps from your first message to delivery.',s1:'Send your product',s1d:'Clear product photos with a readable label, the product name, its key benefit and your target customer.',s2:'Concept & script',s2d:'I write the video concept and the exact words that will be said about your product before production.',s3:'Production',s3d:'I create the video: a presenter talking to camera, a product demo and accurate captions.',s4:'Delivery & revision',s4d:'You receive the video ready to publish within 3 days, with one revision included if you need it.',cta:'Ready to see your product in a video?',ctaSub:'Order on Kafiil, or message me on WhatsApp with your product photos and I will tell you the best opening and concept for it.',orderNow:'Order a video now',whats:'WhatsApp: ',calls:'Calls: ',foot:'Short product video ads',play:'Play ',
+en:{title:'Muhamed Ghoneim | AI Video Ads Creator — Product Video Ads',desc:'Short AI UGC product video ads: a realistic presenter talking to camera, a clear product demo, a strong first 3 seconds and readable captions.',toggle:'العربية',order:'Order a video',badge:'AI UGC · Cinematic Branding Ads',h1a:'A video ad for your product',h1b:'that stops the scroll and sells',hero:'Two styles in one place: a realistic presenter talking to camera and demoing your product, or a premium cinematic branding ad with no presenter. A strong opening that grabs attention in the first 3 seconds, ready for TikTok, Reels and Facebook — no filming, and no need to ship your product.',see:'See the samples',packsBtn:'Packages & prices',by:'By',stat1:'video samples',stat2:'product categories',stat3:'ready for TikTok & Reels',stat4:'day delivery',works:'Samples',worksSub:'Twenty samples across thirteen categories: presenter-led UGC and cinematic branding ads. Tap any video to play it with sound.',packages:'Packages & prices',packsSub:'Special launch pricing for the first orders, then back to the standard price. Every package includes the concept, on-screen captions and one revision.',p1:'One video',best:'Best value',p2:'Three videos',p3:'Five videos',order3:'Order the 3-video pack',order5:'Order the 5-video pack',how:'How it works',howSub:'Four simple steps from your first message to delivery.',s1:'Send your product',s1d:'Clear product photos with a readable label, the product name, its key benefit and your target customer.',s2:'Concept & script',s2d:'I write the video concept and the exact words that will be said about your product before production.',s3:'Production',s3d:'I create the video: a presenter talking to camera, a product demo and accurate captions.',s4:'Delivery & revision',s4d:'You receive the video ready to publish within 3 days, with one revision included if you need it.',cta:'Ready to see your product in a video?',ctaSub:'Order on Kafiil, or message me on WhatsApp with your product photos and I will tell you the best opening and concept for it.',orderNow:'Order a video now',whats:'WhatsApp: ',calls:'Calls: ',foot:'Short product video ads',play:'Play ',loading:'Loading ',retry:'Retry ',
 li1:'Vertical 9:16 video, up to 30 seconds',li2:'Strong opening that grabs attention in the first 3 seconds',li3:'Product demo on camera',li4:'Clear on-screen captions',li5:'One revision',li6:'Delivery within 3 days',li7:'3 videos with three different openings',li8:'Same product, varied selling angles',li9:'Clear captions in every video',li10:'One revision round',li11:'Delivery within 3 days',li12:'5 videos with five different openings to test',li13:'Varied script versions for the same product',li14:'Clear captions in every video',li15:'One revision round',li16:'Delivery within 3 days'},
-ar:{title:'Muhamed Ghoneim | AI Video Ads Creator — فيديوهات إعلانية للمنتجات',desc:'فيديوهات AI UGC إعلانية قصيرة للمنتجات: مقدم واقعي يتحدث للكاميرا، تجربة للمنتج، بداية قوية تشد الانتباه في أول 3 ثوانٍ وكلام مكتوب واضح.',toggle:'English',order:'اطلب فيديو',badge:'AI UGC · إعلانات براندينج سينمائية',h1a:'فيديو إعلاني لمنتجك',h1b:'يوقف السكرول ويبيع',hero:'ستايلين في مكان واحد: مقدم واقعي يتحدث للكاميرا ويجرب المنتج، أو إعلان براندينج سينمائي فاخر من غير مقدم. بداية قوية تشد الانتباه في أول 3 ثوانٍ، جاهز لتيك توك وريلز وفيسبوك، من غير تصوير ومن غير ما تبعت المنتج نفسه.',see:'شاهد العينات',packsBtn:'الباقات والأسعار',by:'صناعة',stat1:'عينة فيديو',stat2:'مجالات منتجات',stat3:'جاهز لتيك توك وريلز',stat4:'أيام للتسليم',works:'العينات',worksSub:'عشرون عينة في ثلاثة عشر مجالًا: UGC بمقدم واقعي وإعلانات براندينج سينمائية. دوس على أي فيديو عشان يشتغل بالصوت.',packages:'الباقات والأسعار',packsSub:'سعر إطلاق خاص لأول طلبات، وبعده يرجع السعر الأساسي. كل باقة تشمل فكرة وكلام مكتوب على الشاشة وتعديل واحد.',p1:'فيديو واحد',best:'الأكثر قيمة',p2:'ثلاثة فيديوهات',p3:'خمسة فيديوهات',order3:'اطلب باقة الثلاثة',order5:'اطلب باقة الخمسة',how:'طريقة الشغل',howSub:'أربع خطوات بسيطة من أول رسالة لحد التسليم.',s1:'ابعت منتجك',s1d:'صور واضحة للمنتج والليبل مقروء، واسم المنتج وأهم فايدة والعميل المستهدف.',s2:'الفكرة والكلام',s2d:'بكتب فكرة الفيديو والكلام اللي هيتقال عن منتجك قبل التنفيذ.',s3:'التنفيذ',s3d:'بصنع الفيديو: مقدم يتحدث للكاميرا، تجربة للمنتج، وكلام مكتوب مضبوط.',s4:'التسليم والتعديل',s4d:'تستلم الفيديو جاهز للنشر خلال 3 أيام، ومعاك تعديل واحد لو احتجت.',cta:'جاهز نشوف منتجك في فيديو؟',ctaSub:'اطلب من كفيل، أو كلمني واتساب بصور منتجك وأقولك أنسب بداية وفكرة ليه.',orderNow:'اطلب فيديو دلوقتي',whats:'واتساب: ',calls:'مكالمات: ',foot:'فيديوهات إعلانية قصيرة للمنتجات',play:'تشغيل ',
+ar:{title:'Muhamed Ghoneim | AI Video Ads Creator — فيديوهات إعلانية للمنتجات',desc:'فيديوهات AI UGC إعلانية قصيرة للمنتجات: مقدم واقعي يتحدث للكاميرا، تجربة للمنتج، بداية قوية تشد الانتباه في أول 3 ثوانٍ وكلام مكتوب واضح.',toggle:'English',order:'اطلب فيديو',badge:'AI UGC · إعلانات براندينج سينمائية',h1a:'فيديو إعلاني لمنتجك',h1b:'يوقف السكرول ويبيع',hero:'ستايلين في مكان واحد: مقدم واقعي يتحدث للكاميرا ويجرب المنتج، أو إعلان براندينج سينمائي فاخر من غير مقدم. بداية قوية تشد الانتباه في أول 3 ثوانٍ، جاهز لتيك توك وريلز وفيسبوك، من غير تصوير ومن غير ما تبعت المنتج نفسه.',see:'شاهد العينات',packsBtn:'الباقات والأسعار',by:'صناعة',stat1:'عينة فيديو',stat2:'مجالات منتجات',stat3:'جاهز لتيك توك وريلز',stat4:'أيام للتسليم',works:'العينات',worksSub:'عشرون عينة في ثلاثة عشر مجالًا: UGC بمقدم واقعي وإعلانات براندينج سينمائية. دوس على أي فيديو عشان يشتغل بالصوت.',packages:'الباقات والأسعار',packsSub:'سعر إطلاق خاص لأول طلبات، وبعده يرجع السعر الأساسي. كل باقة تشمل فكرة وكلام مكتوب على الشاشة وتعديل واحد.',p1:'فيديو واحد',best:'الأكثر قيمة',p2:'ثلاثة فيديوهات',p3:'خمسة فيديوهات',order3:'اطلب باقة الثلاثة',order5:'اطلب باقة الخمسة',how:'طريقة الشغل',howSub:'أربع خطوات بسيطة من أول رسالة لحد التسليم.',s1:'ابعت منتجك',s1d:'صور واضحة للمنتج والليبل مقروء، واسم المنتج وأهم فايدة والعميل المستهدف.',s2:'الفكرة والكلام',s2d:'بكتب فكرة الفيديو والكلام اللي هيتقال عن منتجك قبل التنفيذ.',s3:'التنفيذ',s3d:'بصنع الفيديو: مقدم يتحدث للكاميرا، تجربة للمنتج، وكلام مكتوب مضبوط.',s4:'التسليم والتعديل',s4d:'تستلم الفيديو جاهز للنشر خلال 3 أيام، ومعاك تعديل واحد لو احتجت.',cta:'جاهز نشوف منتجك في فيديو؟',ctaSub:'اطلب من كفيل، أو كلمني واتساب بصور منتجك وأقولك أنسب بداية وفكرة ليه.',orderNow:'اطلب فيديو دلوقتي',whats:'واتساب: ',calls:'مكالمات: ',foot:'فيديوهات إعلانية قصيرة للمنتجات',play:'تشغيل ',loading:'جاري تحميل ',retry:'إعادة محاولة ',
 li1:'فيديو عمودي 9:16 حتى 30 ثانية',li2:'بداية قوية تشد الانتباه في أول 3 ثوانٍ',li3:'تجربة للمنتج أمام الكاميرا',li4:'كلام مكتوب واضح',li5:'تعديل واحد',li6:'تسليم خلال 3 أيام',li7:'3 فيديوهات بثلاث بدايات مختلفة',li8:'نفس المنتج بزوايا بيع متنوعة',li9:'كلام مكتوب واضح في كل فيديو',li10:'جولة تعديل واحدة',li11:'تسليم خلال 3 أيام',li12:'5 فيديوهات بخمس بدايات مختلفة للاختبار',li13:'نسخ سكربت متنوعة لنفس المنتج',li14:'كلام مكتوب واضح في كل فيديو',li15:'جولة تعديل واحدة',li16:'تسليم خلال 3 أيام'}};
 const works=[
  {id:'luma-glow',cat:'beauty',dur:'0:26',en:{tag:'Beauty & skincare',title:'Luma Glow Serum',desc:'A branded product with a readable label; two drops applied to the cheek.'},ar:{tag:'عناية وبشرة',title:'سيروم Luma Glow',desc:'منتج ببراند وليبل مقروء، تجربة نقطتين على الخد.'}},
@@ -289,19 +293,50 @@ function render(){
  document.getElementById('lang-toggle').textContent=t.toggle;
  document.querySelectorAll('[data-i18n]').forEach(el=>{const k=el.dataset.i18n;if(t[k]!==undefined)el.textContent=t[k];});
  grid.innerHTML=works.map(w=>`<article class="card${activeFilter!=='all'&&w.cat!==activeFilter?' hide':''}" data-cat="${w.cat}">
- <div class="phone"><video src="videos/${w.id}.mp4" poster="posters/${w.id}.jpg" preload="none" playsinline></video>
- <button class="play" aria-label="${t.play}${w[lang].title}"><span>▶</span></button><span class="dur">${w.dur}</span></div>
+ <div class="phone"><video src="videos/${w.id}.mp4" poster="posters/${w.id}.jpg" preload="metadata" playsinline webkit-playsinline></video>
+ <button type="button" class="play" data-title="${w[lang].title}" aria-label="${t.play}${w[lang].title}"><span aria-hidden="true">▶</span></button><span class="dur">${w.dur}</span></div>
  <div class="meta"><span class="tag">${w[lang].tag}</span><h3>${w[lang].title}</h3><p>${w[lang].desc}</p></div></article>`).join('');
  filters.innerHTML=cats[lang].map(c=>`<button data-f="${c[0]}" class="${c[0]===activeFilter?'on':''}">${c[1]}</button>`).join('');
 }
 document.getElementById('lang-toggle').addEventListener('click',()=>{lang=lang==='en'?'ar':'en';localStorage.setItem('lang',lang);render();});
 filters.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;activeFilter=b.dataset.f;render();});
-grid.addEventListener('click',e=>{const btn=e.target.closest('.play');const vid=e.target.closest('video');
- const v=btn?btn.parentElement.querySelector('video'):vid;if(!v)return;
- document.querySelectorAll('video').forEach(x=>{if(x!==v){x.pause();x.parentElement.querySelector('.play').style.display='grid';}});
- if(v.paused){v.controls=true;v.play();v.parentElement.querySelector('.play').style.display='none';}
- else{v.pause();v.parentElement.querySelector('.play').style.display='grid';}});
+function setPlayState(v,state){
+ const btn=v.parentElement.querySelector('.play');if(!btn)return;
+ const t=I18N[lang],title=btn.dataset.title||'';
+ btn.classList.toggle('loading',state==='loading');
+ btn.classList.toggle('error',state==='error');
+ btn.querySelector('span').textContent=state==='loading'?'':state==='error'?'↻':'▶';
+ btn.setAttribute('aria-label',(state==='loading'?t.loading:state==='error'?t.retry:t.play)+title);
+ btn.style.display=state==='playing'?'none':'grid';
+}
+grid.addEventListener('click',e=>{
+ const btn=e.target.closest('.play');if(!btn)return;
+ const v=btn.parentElement.querySelector('video');if(!v||btn.classList.contains('loading'))return;
+ grid.querySelectorAll('video').forEach(x=>{if(x!==v&&!x.paused)x.pause();});
+ if(v.ended)v.currentTime=0;
+ v.controls=true;
+ setPlayState(v,'loading');
+ if(v.readyState===0)v.load();
+ const p=v.play();
+ if(p&&p.catch)p.catch(err=>{if(v.paused)setPlayState(v,err&&err.name==='AbortError'?'paused':'error');});
+});
+['playing','pause','ended','waiting','error'].forEach(type=>{
+ grid.addEventListener(type,e=>{
+  const v=e.target;if(!v||v.tagName!=='VIDEO')return;
+  if(type==='playing')setPlayState(v,'playing');
+  else if(type==='waiting'){if(!v.paused)setPlayState(v,'loading');}
+  else if(type==='error'){v.controls=false;setPlayState(v,'error');}
+  else setPlayState(v,'paused');
+ },true);
+});
 render();
+(function(){
+ const m=document.querySelector('.marquee');if(!m||!('IntersectionObserver' in window))return;
+ new IntersectionObserver(entries=>{
+  const visible=entries[0].isIntersecting;
+  m.querySelectorAll('video').forEach(v=>{if(visible){const p=v.play();if(p&&p.catch)p.catch(()=>{});}else v.pause();});
+ },{threshold:.05}).observe(m);
+})();
 </script>
   <a class="btn sticky-order" data-i18n="order" href="https://kafiil.com/service/266283" target="_blank" rel="noopener">Order a video</a>
 
